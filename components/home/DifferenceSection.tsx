@@ -9,32 +9,32 @@ import Card from '../ui/Card';
 const pillars = [
   {
     icon: Award,
-    title: "Built for Executives",
-    description: "We understand the corporate world. Your brand will be sophisticated, strategic, and aligned with your organization's expectations.",
+    title: "Executive-Grade Only",
+    description: "No generic influencer BS. We speak C-suite. Your brand will be polished, strategic, and powerful enough to impress the boardroom.",
     features: [
       "Board-ready positioning",
-      "Corporate-appropriate content",
-      "Stakeholder-aware messaging",
+      "Corporate-grade content",
+      "Stakeholder-proof messaging",
     ],
   },
   {
     icon: Shield,
-    title: "Absolute Discretion",
-    description: "Your privacy is paramount. We work behind the scenes with complete confidentiality. No case studies without explicit permission.",
+    title: "Fort Knox Discretion",
+    description: "Your secrets stay secret. We operate in stealth mode with iron-clad NDAs. No testimonials, no case studies, no questions asked.",
     features: [
       "NDA-protected engagements",
-      "Private strategy sessions",
-      "Confidential results",
+      "100% confidential sessions",
+      "Zero public attribution",
     ],
   },
   {
     icon: TrendingUp,
-    title: "Results, Not Vanity",
-    description: "We don't chase followers. We build influence that converts to business outcomes: deals, partnerships, career opportunities.",
+    title: "Revenue, Not Vanity Metrics",
+    description: "Follower counts mean nothing. We build influence that converts to cold, hard results: deals closed, doors opened, opportunities multiplied.",
     features: [
-      "Revenue-focused strategy",
-      "Measurable outcomes",
-      "Quality over quantity",
+      "ROI-focused strategy",
+      "Measurable business impact",
+      "Quality beats quantity, always",
     ],
   },
 ];
@@ -44,12 +44,12 @@ export default function DifferenceSection() {
     <Section background="white">
       <div className="text-center mb-12">
         <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary mb-6">
-          We Make Leaders Visible. Intentionally. Strategically. Discreetly.
+          Stop Being the Best-Kept Secret. Start Being Sought After.
         </h2>
         <p className="text-xl text-gray-700 max-w-3xl mx-auto">
-          MarketYou is the personal branding partner for executives who need results, not theory.
-          We combine 20+ years of business strategy with deep digital expertise to position you
-          where opportunities find you.
+          <strong>MarketYou = Results, Not Fluff.</strong><br />
+          20+ years of business strategy meets cutting-edge digital expertise.
+          We position you where opportunities hunt you down—not the other way around.
         </p>
       </div>
 

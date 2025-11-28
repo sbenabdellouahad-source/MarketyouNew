@@ -9,23 +9,23 @@ import Card from '../ui/Card';
 const problems = [
   {
     icon: Eye,
-    title: "You're Invisible",
-    description: "Board members, investors, and partners research you online. An empty or outdated profile costs you credibility before you walk in the room.",
+    title: "Invisible = Irrelevant",
+    description: "Board members Google you. Investors stalk your LinkedIn. Partners check your presence. If they find nothing? Game over before you even start.",
   },
   {
     icon: Users,
-    title: "Competitors Get the Calls",
-    description: "While you wait for referrals, executives with visible brands get inbound opportunities—boards, speaking, partnerships.",
+    title: "Your Competitors Own Your Opportunities",
+    description: "While you wait for referrals, they&apos;re closing deals that could&apos;ve been yours. Visibility wins—every single time.",
   },
   {
     icon: FileText,
-    title: "Your Reputation Isn't Yours",
-    description: "Without an intentional presence, your narrative is written by others—old news, random photos, or nothing at all.",
+    title: "Someone Else Is Writing Your Story",
+    description: "No presence = no control. Your reputation is shaped by outdated articles, random photos, or worse—absolute silence.",
   },
   {
     icon: Briefcase,
-    title: "Missed Strategic Opportunities",
-    description: "The CEO role, the advisory position, the keynote invitation—they went to someone more visible, not more qualified.",
+    title: "You're Qualified. They Got The Call.",
+    description: "That board seat. That keynote. That partnership. They didn&apos;t go to the best candidate. They went to the most visible one.",
   },
 ];
 
@@ -34,11 +34,12 @@ export default function ProblemSection() {
     <Section background="gray">
       <div className="text-center mb-12">
         <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary mb-6">
-          You&apos;re the Best-Kept Secret in Your Industry. That&apos;s the Problem.
+          Best-Kept Secret? More Like Best-Kept Invisible.
         </h2>
         <p className="text-xl text-gray-700 max-w-3xl mx-auto">
-          You close deals. You lead teams. You deliver results.<br />
-          But when someone Googles your name before a meeting, what do they find?
+          <strong>You close deals. Lead teams. Deliver results.</strong><br />
+          But when someone Googles your name before a meeting—crickets.
+          That&apos;s costing you more than you think.
         </p>
       </div>
 
@@ -62,7 +63,7 @@ export default function ProblemSection() {
 
       <div className="text-center mt-12">
         <p className="text-xl font-semibold text-gray-800 italic">
-          &quot;What&apos;s the point of being an expert if no one knows?&quot;
+          &quot;Expertise without visibility is just an expensive hobby.&quot;
         </p>
       </div>
     </Section>

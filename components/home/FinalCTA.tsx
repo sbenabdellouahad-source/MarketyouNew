@@ -16,11 +16,11 @@ export default function FinalCTA() {
         className="max-w-4xl mx-auto text-center"
       >
         <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary mb-6">
-          Your Competitors Are Building Their Brands Right Now.
+          While You Wait, Your Competitors Are Winning.
         </h2>
         <p className="text-xl text-gray-700 mb-8">
-          The question isn&apos;t whether personal branding matters—it&apos;s whether
-          you&apos;ll take control of your narrative or let the market decide for you.
+          <strong>Personal branding isn&apos;t optional anymore—it&apos;s survival.</strong><br />
+          The only question: Will you own your story, or let others write it for you?
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <Button href="/contact" variant="primary" size="lg">

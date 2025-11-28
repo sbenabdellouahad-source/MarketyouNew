@@ -16,7 +16,7 @@ const services = [
     badgeVariant: 'primary' as const,
     title: 'Pack Discovery',
     subtitle: 'Your Brand Foundation',
-    description: 'The essential first step. Audit, positioning, and strategy—delivered as "Done For You" or through 1-to-1 Coaching.',
+    description: 'The launch pad. Full audit, sharp positioning, killer strategy. Done For You or side-by-side coaching—your call.',
     href: '/services/pack-discovery',
   },
   {
@@ -25,7 +25,7 @@ const services = [
     badgeVariant: 'accent' as const,
     title: 'Monthly Support',
     subtitle: 'Continuous Growth',
-    description: 'Ongoing partnership to build momentum with content creation, management, and optimization.',
+    description: 'The engine. We create, manage, and optimize your content month after month. Momentum builds. Opportunities multiply.',
     href: '/services/monthly-support',
   },
   {
@@ -34,7 +34,7 @@ const services = [
     badgeVariant: 'success' as const,
     title: 'À La Carte',
     subtitle: 'Targeted Solutions',
-    description: 'Specific services for specific needs—from executive photography to PR support.',
+    description: 'The precision strike. Executive photography. PR support. Whatever you need—without the commitment.',
     href: '/services/a-la-carte',
   },
 ];
@@ -51,15 +51,14 @@ export default function ServicesPage() {
           className="max-w-4xl mx-auto text-center"
         >
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-primary mb-6">
-            Build Your Personal Brand Your Way
+            Choose Your Path to Visibility
           </h1>
           <p className="text-xl text-gray-700 mb-6">
-            MarketYou offers different services depending on your needs, the time and
-            involvement you wish to devote, and your budget.
+            <strong>One size fits nobody.</strong> Pick the approach that matches your
+            goals, timeline, and budget. All backed by results, not promises.
           </p>
           <p className="text-lg text-gray-600">
-            For monthly support, we recommend a minimum of 6 months to achieve lasting,
-            consistent results.
+            Pro tip: 6+ months of monthly support = momentum that actually sticks.
           </p>
         </motion.div>
       </Section>
@@ -97,10 +96,11 @@ export default function ServicesPage() {
       <Section background="white">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-primary mb-6">
-            Not sure which service is right for you?
+            Still Not Sure Where to Start?
           </h2>
           <p className="text-xl text-gray-700 mb-8">
-            Book a strategy call and we&apos;ll help you choose the best path forward.
+            Book a strategy call. We&apos;ll map out the exact path that fits your goals.
+            Zero pressure, 100% clarity.
           </p>
           <Button href="/contact" variant="primary" size="lg">
             Book Your Strategy Call

@@ -16,17 +16,16 @@ export default function HeroSection() {
           className="max-w-4xl mx-auto text-center"
         >
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
-            Your Expertise Deserves to Be Visible.
+            Invisible Expertise = Zero Opportunities
           </h1>
           <p className="text-xl md:text-2xl text-gray-200 mb-8 leading-relaxed">
-            You&apos;ve spent years building expertise. But in today&apos;s digital world,
-            if decision-makers can&apos;t find you online, you&apos;re invisible to the
-            opportunities you deserve.
+            You&apos;ve spent years mastering your craft. But if decision-makers
+            can&apos;t find you online, your expertise might as well not exist.
           </p>
           <p className="text-lg md:text-xl text-gray-300 mb-10">
-            We help C-level executives and entrepreneurs build a powerful personal brand
-            that opens doors, attracts opportunities, and positions you as the authority
-            in your field.
+            <strong>Unleash your personal branding.</strong> We transform C-level executives
+            and entrepreneurs into visible authorities who attract premium opportunities,
+            close bigger deals, and get invited where it matters.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button href="/contact" variant="primary" size="lg">

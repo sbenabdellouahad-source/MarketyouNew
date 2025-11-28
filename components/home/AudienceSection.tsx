@@ -10,30 +10,30 @@ const audiences = [
   {
     icon: Crown,
     title: "C-Suite Executives",
-    description: "CEOs, CFOs, COOs ready to amplify their leadership presence and attract board opportunities.",
+    description: "CEOs, CFOs, COOs who want board seats, keynote invites, and opportunities that come to them—not the other way around.",
   },
   {
     icon: Building2,
     title: "Corporate Leaders",
-    description: "VPs and Directors positioning for the next level while building external credibility.",
+    description: "VPs and Directors gunning for the C-suite. You&apos;ve earned it internally—now own it externally.",
   },
   {
     icon: Rocket,
     title: "Entrepreneurs & Founders",
-    description: "Business owners who need to be the face of their company and attract investors and partners.",
+    description: "You built the business. Now become its unstoppable face. Investors, partners, and clients need to know you exist.",
   },
   {
     icon: Lightbulb,
     title: "Consultants & Advisors",
-    description: "Experts building thought leadership to attract premium clients and speaking engagements.",
+    description: "Stop chasing clients. Build the authority that makes premium clients chase you instead.",
   },
 ];
 
 const outcomes = [
-  "Accelerate your career to the C-suite",
-  "Attract investors, partners & clients",
-  "Get invited to speak & advise",
-  "Control your professional narrative",
+  "Fast-track to C-suite or board positions",
+  "Attract investors, partners & premium clients on autopilot",
+  "Get invited to speak, advise, and lead—without asking",
+  "Own your narrative before someone else writes it",
 ];
 
 export default function AudienceSection() {
@@ -41,11 +41,12 @@ export default function AudienceSection() {
     <Section background="gray">
       <div className="text-center mb-12">
         <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary mb-6">
-          For Leaders Who Refuse to Be Overlooked
+          Built for Leaders Who Refuse to Stay Invisible
         </h2>
         <p className="text-xl text-gray-700 max-w-3xl mx-auto">
-          If you&apos;ve achieved success through competence alone, imagine what happens
-          when the right people finally see what you can do.
+          <strong>You&apos;ve conquered through competence.</strong><br />
+          Now imagine what happens when the right people actually see your power.
+          Spoiler: Everything changes.
         </p>
       </div>
 
